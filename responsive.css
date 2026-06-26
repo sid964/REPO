@@ -1,0 +1,175 @@
+/* =========================================
+   Rujal Counselling Center — Responsive
+   ========================================= */
+
+/* Tablet (768px+)
+   --------------- */
+@media (min-width: 768px) {
+  .hero-grid {
+    grid-template-columns: 1.1fr 0.9fr;
+  }
+
+  .hero-stats {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .support-card {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .services-tabs {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .vision-values {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .approach-values {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .process-steps {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .testimonials-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .qualifications {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .form-row {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Desktop (1024px+)
+   ----------------- */
+@media (min-width: 1024px) {
+  .desktop-nav {
+    display: block;
+  }
+
+  .desktop-book {
+    display: inline-flex;
+  }
+
+  .menu-toggle {
+    display: none;
+  }
+
+  .mood-grid {
+    grid-template-columns: 0.9fr 1.1fr;
+  }
+
+  .services-grid {
+    grid-template-columns: 0.9fr 1.1fr;
+  }
+
+  .vision-grid {
+    grid-template-columns: 0.9fr 1.1fr;
+  }
+
+  .approach-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .calm-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .location-grid {
+    grid-template-columns: 0.9fr 1.1fr;
+  }
+
+  .booking-grid {
+    grid-template-columns: 0.9fr 1.1fr;
+  }
+
+  .support-card {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .testimonials-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  }
+
+  .reassurance-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .about-card {
+    grid-template-columns: 0.4fr 0.6fr;
+  }
+
+  .hero-visual {
+    position: relative;
+  }
+
+  .hero-note {
+    position: absolute;
+    bottom: -2rem;
+    left: 0;
+  }
+}
+
+/* Large Desktop (1280px+)
+   ----------------------- */
+@media (min-width: 1280px) {
+  .container {
+    padding-inline: var(--space-12);
+  }
+}
+
+/* Mobile menu open body lock */
+body.menu-open {
+  overflow: hidden;
+}
+
+/* Small Mobile (520px and below)
+   ------------------------------ */
+@media (max-width: 520px) {
+  .brand-logo {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+
+  .brand-name {
+    font-size: 1.1rem;
+  }
+
+  .brand-owner {
+    font-size: 0.65rem;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  .hero-image-shell {
+    padding: var(--space-5);
+  }
+
+  .gallery-track {
+    grid-auto-columns: minmax(16rem, 88%);
+  }
+
+  .floating-whatsapp {
+    display: none;
+  }
+}
